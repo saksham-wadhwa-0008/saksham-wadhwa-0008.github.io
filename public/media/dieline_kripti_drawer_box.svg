@@ -1,0 +1,303 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1600" width="100%" height="100%">
+  <defs>
+    <style>
+.cut-line { stroke: #D32F2F; stroke-width: 2; fill: none; }
+      .crease-line { stroke: #1976D2; stroke-width: 2; stroke-dasharray: 6,4; fill: none; }
+      .bleed-line { stroke: #388E3C; stroke-width: 1.5; stroke-dasharray: 3,3; fill: none; opacity: 0.6; }
+      .dimension-line { stroke: #757575; stroke-width: 1; fill: none; }
+      .dim-text { font-family: 'Montserrat', sans-serif; font-size: 13px; fill: #616161; font-weight: 500; }
+      .brand-title { font-family: 'Cormorant Garamond', serif; font-size: 42px; font-weight: 700; fill: #56502B; letter-spacing: 4px; }
+      .gold-text { fill: #C29B48; }
+      .brand-sub { font-family: 'Montserrat', sans-serif; font-size: 11px; letter-spacing: 3px; fill: #7E7849; text-transform: uppercase; font-weight: 600; }
+      .story-title { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-style: italic; fill: #3E3B20; font-weight: 600; }
+      .story-body { font-family: 'Cormorant Garamond', serif; font-size: 13.5px; fill: #4A463B; line-height: 1.5; }
+      .step-num { font-family: 'Montserrat', sans-serif; font-size: 10px; font-weight: 700; fill: #C29B48; letter-spacing: 1px; }
+      .step-head { font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 700; fill: #3E3B20; }
+      .step-desc { font-family: 'Montserrat', sans-serif; font-size: 9.5px; fill: #6B655B; }
+      .box-bg-ivory { fill: #FBF8F1; }
+      .box-bg-olive { fill: #3E3B20; }
+      .tray-bg { fill: #FAF6ED; }
+      .gold-border { stroke: #D4AF37; stroke-width: 1.5; fill: none; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="2400" height="1600" fill="#F4F1EA" />
+
+  <!-- Sheet Header / Title Bar -->
+  <rect x="60" y="40" width="2280" height="90" fill="#3E3B20" rx="8" />
+  <text x="90" y="82" font-family="'Montserrat', sans-serif" font-size="24" font-weight="700" fill="#F8F5EE" letter-spacing="2">KRIPTI · HENNA DRAWER BOX · PRINT-READY FLAT DIELINE SPECIFICATION</text>
+  <text x="90" y="108" font-family="'Montserrat', sans-serif" font-size="13" font-weight="400" fill="#D4AF37" letter-spacing="1">MATCHBOX STYLE (SLEEVE + INNER DRAWER) · 8.0 × 6.0 × 1.0 IN · BOARD: 350 GSM MATTE · SPOT: PANTONE 18-0627 TCX + GOLD FOIL</text>
+  <text x="2100" y="95" font-family="'Montserrat', sans-serif" font-size="14" font-weight="600" fill="#F8F5EE">SCALE: 1:1 TRUE PROPORTION</text>
+
+  <!-- Legend -->
+  <g transform="translate(60, 145)">
+    <line x1="0" y1="15" x2="40" y2="15" class="cut-line" />
+    <text x="50" y="19" font-family="'Montserrat'" font-size="12" fill="#333">Cut Line</text>
+
+    <line x1="150" y1="15" x2="190" y2="15" class="crease-line" />
+    <text x="200" y="19" font-family="'Montserrat'" font-size="12" fill="#333">Crease / Fold</text>
+
+    <line x1="330" y1="15" x2="370" y2="15" class="bleed-line" />
+    <text x="380" y="19" font-family="'Montserrat'" font-size="12" fill="#333">Bleed (0.125 in)</text>
+
+    <rect x="520" y="8" width="20" height="14" fill="#C29B48" opacity="0.3" stroke="#C29B48" />
+    <text x="550" y="19" font-family="'Montserrat'" font-size="12" fill="#333">Gold Foil Stamp Area</text>
+  </g>
+
+  <!-- ========================================================================================= -->
+  <!-- 1. SLEEVE (OUTER WRAP - FLAT UNFOLDED) -->
+  <!-- Total Dimensions: 8 in high (560px) x (0.75 + 1.0 + 6.0 + 1.0 + 6.0 = 14.75 in wide = 1032px) -->
+  <!-- ========================================================================================= -->
+
+  <g id="SLEEVE_GROUP" transform="translate(100, 220)">
+    <!-- Header -->
+    <text x="0" y="-15" font-family="'Montserrat'" font-size="16" font-weight="700" fill="#3E3B20">1 / SLEEVE (OUTER WRAP · OPEN AT BOTH 8×1 IN ENDS · SLIDES FROM EITHER SIDE)</text>
+
+    <!-- Bleed background -->
+    <rect x="-10" y="-10" width="1070" height="580" fill="#FAF7F0" />
+
+    <!-- Panel 1: Glue Flap (0.75 in = 52px) -->
+    <g transform="translate(0, 0)">
+      <polygon points="0,20 52,0 52,560 0,540" fill="#EBE5D8" stroke="#D32F2F" stroke-width="1.5" />
+      <line x1="52" y1="0" x2="52" y2="560" class="crease-line" />
+      <text x="18" y="280" font-family="'Montserrat'" font-size="11" fill="#888" transform="rotate(-90, 18, 280)">GLUE FLAP (0.75 in)</text>
+    </g>
+
+    <!-- Panel 2: Left Spine (1.0 in = 70px) -->
+    <g transform="translate(52, 0)">
+      <rect x="0" y="0" width="70" height="560" class="box-bg-olive" />
+      <line x1="70" y1="0" x2="70" y2="560" class="crease-line" />
+      <text x="35" y="280" font-family="'Cormorant Garamond'" font-size="20" font-weight="700" fill="#D4AF37" letter-spacing="6" transform="rotate(-90, 35, 280)">KRIPTI · FIRST CHOICE</text>
+    </g>
+
+    <!-- Panel 3: Front Panel (6.0 in = 420px) -->
+    <g transform="translate(122, 0)">
+      <rect x="0" y="0" width="420" height="560" class="box-bg-ivory" />
+      <line x1="420" y1="0" x2="420" y2="560" class="crease-line" />
+
+      <!-- Inner gold hairline frame -->
+      <rect x="20" y="20" width="380" height="520" class="gold-border" stroke-dasharray="3,3" />
+
+      <!-- Front Artwork -->
+      <g transform="translate(210, 80)" text-anchor="middle">
+        <!-- Logo Emblem -->
+        <circle cx="0" cy="0" r="24" fill="none" stroke="#C29B48" stroke-width="1.5" />
+        <path d="M-10,-5 C-2,-15 2,-15 10,-5 C12,5 0,16 0,16 C0,16 -12,5 -10,-5 Z" fill="#C29B48" />
+        
+        <text y="48" class="brand-sub">PREMIUM HENNA COLLECTION</text>
+        <text y="90" class="brand-title">Kripti</text>
+        <text y="120" font-family="'Cormorant Garamond'" font-size="17" font-style="italic" fill="#56502B">Drawn by hand. Worn as a story.</text>
+
+        <!-- Divider -->
+        <line x1="-40" y1="140" x2="40" y2="140" stroke="#C29B48" stroke-width="1" />
+
+        <!-- Nani's Poetic Quote -->
+        <text y="175" class="story-body" font-size="14.5">Some traditions never fade - they find new hands</text>
+        <text y="195" class="story-body" font-size="14.5">to carry them. For generations, henna has coloured</text>
+        <text y="215" class="story-body" font-size="14.5">our palms and turned skin into a canvas of quiet joy,</text>
+        <text y="235" class="story-body" font-size="14.5">whenever the moment calls for it.</text>
+        <text y="265" class="story-body" font-size="14.5" font-style="italic" fill="#3E3B20" font-weight="600">Kripti honours that ritual - purer, gentler, more beautiful.</text>
+
+        <text y="320" font-family="'Montserrat'" font-size="10" letter-spacing="4" fill="#C29B48" font-weight="700">FOR THE ART OF ADORNMENT</text>
+        <text y="380" font-family="'Montserrat'" font-size="9" letter-spacing="1.5" fill="#7E7849">NET 12 HENNA CONES × 25 g · 100% HERBAL</text>
+      </g>
+    </g>
+
+    <!-- Panel 4: Right Spine (1.0 in = 70px) -->
+    <g transform="translate(542, 0)">
+      <rect x="0" y="0" width="70" height="560" class="box-bg-olive" />
+      <line x1="70" y1="0" x2="70" y2="560" class="crease-line" />
+      <text x="35" y="280" font-family="'Cormorant Garamond'" font-size="20" font-weight="700" fill="#D4AF37" letter-spacing="6" transform="rotate(-90, 35, 280)">KRIPTI · 100% HERBAL</text>
+    </g>
+
+    <!-- Panel 5: Back Panel with Nani's Illustrated Storyline (6.0 in = 420px) -->
+    <g transform="translate(612, 0)">
+      <rect x="0" y="0" width="420" height="560" class="box-bg-ivory" />
+      <rect x="20" y="20" width="380" height="520" class="gold-border" stroke-dasharray="3,3" />
+
+      <!-- Back Content -->
+      <g transform="translate(40, 50)">
+        <text x="0" y="10" font-family="'Montserrat'" font-size="11" letter-spacing="2" font-weight="700" fill="#C29B48">NAANI KI RASOI SE · THE DESI STORYLINE</text>
+        <text x="0" y="32" font-family="'Cormorant Garamond'" font-size="18" font-style="italic" font-weight="600" fill="#3E3B20">The Sacred Craft of Courtyard Henna</text>
+
+        <!-- 4 Step Storyline Strip -->
+        <g transform="translate(0, 50)">
+          <!-- Step 1 -->
+          <rect x="0" y="0" width="80" height="75" fill="#FAF5EB" rx="4" stroke="#E2DBD0" />
+          <circle cx="40" cy="22" r="12" fill="#56502B" />
+          <text x="40" y="26" font-family="'Montserrat'" font-size="10" fill="#F8F5EE" font-weight="700" text-anchor="middle">1</text>
+          <text x="40" y="46" font-family="'Montserrat'" font-size="8.5" font-weight="700" fill="#3E3B20" text-anchor="middle">MITTI &amp; SUN</text>
+          <text x="40" y="60" font-family="'Montserrat'" font-size="7" fill="#7E7849" text-anchor="middle">Sojat Terroir</text>
+
+          <!-- Step 2 -->
+          <rect x="86" y="0" width="80" height="75" fill="#FAF5EB" rx="4" stroke="#E2DBD0" />
+          <circle cx="126" cy="22" r="12" fill="#56502B" />
+          <text x="126" y="26" font-family="'Montserrat'" font-size="10" fill="#F8F5EE" font-weight="700" text-anchor="middle">2</text>
+          <text x="126" y="46" font-family="'Montserrat'" font-size="8.5" font-weight="700" fill="#3E3B20" text-anchor="middle">CHHAON-CURE</text>
+          <text x="126" y="60" font-family="'Montserrat'" font-size="7" fill="#7E7849" text-anchor="middle">Shade Dried</text>
+
+          <!-- Step 3 -->
+          <rect x="172" y="0" width="80" height="75" fill="#FAF5EB" rx="4" stroke="#E2DBD0" />
+          <circle cx="212" cy="22" r="12" fill="#56502B" />
+          <text x="212" y="26" font-family="'Montserrat'" font-size="10" fill="#F8F5EE" font-weight="700" text-anchor="middle">3</text>
+          <text x="212" y="46" font-family="'Montserrat'" font-size="8.5" font-weight="700" fill="#3E3B20" text-anchor="middle">SIL-BATTA</text>
+          <text x="212" y="60" font-family="'Montserrat'" font-size="7" fill="#7E7849" text-anchor="middle">3x Muslin Sift</text>
+
+          <!-- Step 4 -->
+          <rect x="258" y="0" width="80" height="75" fill="#FAF5EB" rx="4" stroke="#E2DBD0" />
+          <circle cx="298" cy="22" r="12" fill="#56502B" />
+          <text x="298" y="26" font-family="'Montserrat'" font-size="10" fill="#F8F5EE" font-weight="700" text-anchor="middle">4</text>
+          <text x="298" y="46" font-family="'Montserrat'" font-size="8.5" font-weight="700" fill="#3E3B20" text-anchor="middle">LAUNG TEL</text>
+          <text x="298" y="60" font-family="'Montserrat'" font-size="7" fill="#7E7849" text-anchor="middle">Nilgiri &amp; Clove</text>
+        </g>
+
+        <!-- How to Adorn Section -->
+        <g transform="translate(0, 150)">
+          <text x="0" y="0" font-family="'Montserrat'" font-size="10" letter-spacing="2" font-weight="700" fill="#C29B48">HOW TO ADORN · THE SACRED RITUAL</text>
+          <text x="0" y="22" font-family="'Montserrat'" font-size="9" font-weight="700" fill="#3E3B20">01 Cleanse</text>
+          <text x="75" y="22" font-family="'Montserrat'" font-size="9" fill="#555">- Wash and dry skin; avoid oils or body lotions.</text>
+
+          <text x="0" y="42" font-family="'Montserrat'" font-size="9" font-weight="700" fill="#3E3B20">02 Apply</text>
+          <text x="75" y="42" font-family="'Montserrat'" font-size="9" fill="#555">- Snip cone micro-tip; pipe steady, unbroken flow.</text>
+
+          <text x="0" y="62" font-family="'Montserrat'" font-size="9" font-weight="700" fill="#3E3B20">03 Rest</text>
+          <text x="75" y="62" font-family="'Montserrat'" font-size="9" fill="#555">- Let dry 25–35 min; dab lemon-sugar to deepen.</text>
+
+          <text x="0" y="82" font-family="'Montserrat'" font-size="9" font-weight="700" fill="#3E3B20">04 Reveal</text>
+          <text x="75" y="82" font-family="'Montserrat'" font-size="9" fill="#555">- Gently flake off; avoid soap for 8–12 hours.</text>
+        </g>
+
+        <!-- Ingredients & Origin -->
+        <g transform="translate(0, 275)">
+          <text x="0" y="0" font-family="'Montserrat'" font-size="8.5" font-weight="700" fill="#C29B48" letter-spacing="1">100% NATURAL INGREDIENTS</text>
+          <text x="0" y="16" font-family="'Montserrat'" font-size="8.5" fill="#555">Lawsonia inermis (Henna), Eucalyptus globulus (Nilgiri Oil),</text>
+          <text x="0" y="30" font-family="'Montserrat'" font-size="8.5" fill="#555">Syzygium aromaticum (Clove Oil), Black Tea Extract, Lemon, Cane Sugar.</text>
+
+          <text x="0" y="60" font-family="'Montserrat'" font-size="8.5" font-weight="700" fill="#3E3B20">Marketed by KRIPTI · Sri Ganganagar, Rajasthan, India</text>
+          <text x="0" y="74" font-family="'Montserrat'" font-size="8" fill="#777">hello@kripti.com · www.kripti.com · Customer Care: +91-00000-00000</text>
+        </g>
+
+        <!-- Barcode Block -->
+        <g transform="translate(230, 370)">
+          <rect x="0" y="0" width="105" height="48" fill="#FFF" stroke="#DDD" />
+          <!-- Mock Barcode Lines -->
+          <line x1="10" y1="6" x2="10" y2="38" stroke="#000" stroke-width="2" />
+          <line x1="15" y1="6" x2="15" y2="38" stroke="#000" stroke-width="1" />
+          <line x1="18" y1="6" x2="18" y2="38" stroke="#000" stroke-width="3" />
+          <line x1="25" y1="6" x2="25" y2="38" stroke="#000" stroke-width="1.5" />
+          <line x1="30" y1="6" x2="30" y2="38" stroke="#000" stroke-width="2" />
+          <line x1="35" y1="6" x2="35" y2="38" stroke="#000" stroke-width="1" />
+          <line x1="40" y1="6" x2="40" y2="38" stroke="#000" stroke-width="3.5" />
+          <line x1="48" y1="6" x2="48" y2="38" stroke="#000" stroke-width="1" />
+          <line x1="55" y1="6" x2="55" y2="38" stroke="#000" stroke-width="2.5" />
+          <line x1="62" y1="6" x2="62" y2="38" stroke="#000" stroke-width="1" />
+          <line x1="68" y1="6" x2="68" y2="38" stroke="#000" stroke-width="3" />
+          <line x1="75" y1="6" x2="75" y2="38" stroke="#000" stroke-width="1.5" />
+          <line x1="82" y1="6" x2="82" y2="38" stroke="#000" stroke-width="2" />
+          <line x1="90" y1="6" x2="90" y2="38" stroke="#000" stroke-width="2" />
+          <text x="52" y="44" font-family="'Montserrat'" font-size="7" fill="#000" text-anchor="middle">8 901234 567890</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Outer Perimeter Cut Line -->
+    <rect x="0" y="0" width="1032" height="560" class="cut-line" />
+  </g>
+
+  <!-- ========================================================================================= -->
+  <!-- 2. DRAWER TRAY (INNER TRAY - FLAT UNFOLDED) -->
+  <!-- Base: 8 in x 6 in (560px x 420px). Walls: 1.0 in (70px) on 4 sides. Total: 700px x 560px -->
+  <!-- ========================================================================================= -->
+
+  <g id="TRAY_GROUP" transform="translate(1350, 220)">
+    <text x="0" y="-15" font-family="'Montserrat'" font-size="16" font-weight="700" fill="#3E3B20">2 / DRAWER TRAY (INNER RIGID TRAY · BASE 8×6 IN WITH 1 IN WALLS · SLIDES INTO SLEEVE)</text>
+
+    <!-- Overall Tray Cut Bounds -->
+    <!-- Top Wall (70px) -->
+    <g transform="translate(70, 0)">
+      <!-- Top Wall Glue Tabs -->
+      <polygon points="-70,20 0,0 0,70 -70,50" fill="#E8E2D5" stroke="#D32F2F" stroke-width="1.5" />
+      <rect x="0" y="0" width="560" height="70" class="box-bg-olive" />
+      <polygon points="560,0 630,20 630,50 560,70" fill="#E8E2D5" stroke="#D32F2F" stroke-width="1.5" />
+      <text x="280" y="42" font-family="'Montserrat'" font-size="11" fill="#D4AF37" letter-spacing="3" text-anchor="middle">PREMIUM HENNA COLLECTION · KRIPTI</text>
+      <line x1="0" y1="70" x2="560" y2="70" class="crease-line" />
+    </g>
+
+    <!-- Left Wall (70px) -->
+    <g transform="translate(0, 70)">
+      <rect x="0" y="0" width="70" height="420" class="box-bg-olive" />
+      <line x1="70" y1="0" x2="70" y2="420" class="crease-line" />
+      <text x="35" y="210" font-family="'Cormorant Garamond'" font-size="16" fill="#D4AF37" letter-spacing="4" transform="rotate(-90, 35, 210)">FOR THE ART OF ADORNMENT</text>
+    </g>
+
+    <!-- Center Floor / Base (8 in x 6 in = 560px x 420px) -->
+    <g transform="translate(70, 70)">
+      <rect x="0" y="0" width="560" height="420" class="tray-bg" />
+      
+      <!-- Under-Cone Revealed Gold Foil Illustration -->
+      <g transform="translate(280, 140)" text-anchor="middle">
+        <!-- Botanical Mandala -->
+        <circle cx="0" cy="0" r="45" fill="none" stroke="#C29B48" stroke-width="1" stroke-dasharray="4,2" />
+        <circle cx="0" cy="0" r="30" fill="none" stroke="#C29B48" stroke-width="1.5" />
+        <path d="M0,-25 Q10,-10 0,0 Q-10,-10 0,-25 Z" fill="#C29B48" opacity="0.6" />
+        <path d="M25,0 Q10,10 0,0 Q10,-10 25,0 Z" fill="#C29B48" opacity="0.6" />
+        <path d="M0,25 Q-10,10 0,0 Q10,10 0,25 Z" fill="#C29B48" opacity="0.6" />
+        <path d="M-25,0 Q-10,-10 0,0 Q-10,10 -25,0 Z" fill="#C29B48" opacity="0.6" />
+
+        <text y="80" class="story-title" font-size="20">"Jab haathon par chhadhe Nani ka rang,</text>
+        <text y="105" class="story-title" font-size="20">toh har lakeer mein shagun bolta hai."</text>
+
+        <text y="145" class="brand-sub" font-size="9" fill="#7E7849">SINGLE-ORIGIN SOJAT CROPS · 3x MUSLIN SIFT · PURE CLOVE &amp; EUCALYPTUS</text>
+        <text y="165" font-family="'Cormorant Garamond'" font-size="13" font-style="italic" fill="#56502B">Refined in Rajasthan for the woman of today.</text>
+      </g>
+    </g>
+
+    <!-- Right Wall (70px) -->
+    <g transform="translate(630, 70)">
+      <rect x="0" y="0" width="70" height="420" class="box-bg-olive" />
+      <line x1="0" y1="0" x2="0" y2="420" class="crease-line" />
+      <text x="35" y="210" font-family="'Cormorant Garamond'" font-size="16" fill="#D4AF37" letter-spacing="4" transform="rotate(90, 35, 210)">FOR THE ART OF ADORNMENT</text>
+    </g>
+
+    <!-- Bottom Wall (70px) -->
+    <g transform="translate(70, 490)">
+      <line x1="0" y1="0" x2="560" y2="0" class="crease-line" />
+      <polygon points="-70,20 0,0 0,70 -70,50" fill="#E8E2D5" stroke="#D32F2F" stroke-width="1.5" />
+      <rect x="0" y="0" width="560" height="70" class="box-bg-olive" />
+      <polygon points="560,0 630,20 630,50 560,70" fill="#E8E2D5" stroke="#D32F2F" stroke-width="1.5" />
+      <text x="280" y="42" font-family="'Montserrat'" font-size="11" fill="#D4AF37" letter-spacing="3" text-anchor="middle">FIRST CHOICE FOREVER · 100% HERBAL</text>
+    </g>
+
+    <!-- Tray Outline Cut Lines -->
+    <path d="M70,0 L630,0 L630,70 L700,70 L700,490 L630,490 L630,560 L70,560 L70,490 L0,490 L0,70 L70,70 Z" class="cut-line" />
+  </g>
+
+  <!-- ========================================================================================= -->
+  <!-- 3. PRODUCTION & TECHNICAL SPECIFICATION FOOTER -->
+  <!-- ========================================================================================= -->
+  <g transform="translate(100, 960)">
+    <rect x="0" y="0" width="2200" height="260" fill="#FFF" rx="10" stroke="#DDD" />
+    
+    <text x="40" y="40" font-family="'Montserrat'" font-size="15" font-weight="700" fill="#3E3B20" letter-spacing="1">TECHNICAL PRODUCTION SPECIFICATIONS FOR PRINT VENDOR</text>
+    
+    <g transform="translate(40, 70)">
+      <text x="0" y="0" font-family="'Montserrat'" font-size="12" font-weight="700" fill="#56502B">1. BOX STRUCTURE &amp; STYLE</text>
+      <text x="0" y="22" font-family="'Montserrat'" font-size="11" fill="#555">Two-piece Matchbox / Drawer Box with dual-side slide-through sleeve.</text>
+      <text x="0" y="40" font-family="'Montserrat'" font-size="11" fill="#555">Outer Sleeve: 8.0 × 6.0 × 1.0 inch (folded). Inner Tray: 8.0 × 6.0 × 1.0 inch with 4-corner glue tabs.</text>
+
+      <text x="500" y="0" font-family="'Montserrat'" font-size="12" font-weight="700" fill="#56502B">2. PAPER BOARD &amp; SUBSTRATE</text>
+      <text x="500" y="22" font-family="'Montserrat'" font-size="11" fill="#555">Board: 320–350 GSM Virgin SBS Food-Grade / Cosmetic Art Board.</text>
+      <text x="500" y="40" font-family="'Montserrat'" font-size="11" fill="#555">Coating: Soft-Touch Velvet Matte Lamination on exterior; anti-scuff treatment.</text>
+
+      <text x="1000" y="0" font-family="'Montserrat'" font-size="12" font-weight="700" fill="#56502B">3. SPOT COLORS &amp; FOIL</text>
+      <text x="1000" y="22" font-family="'Montserrat'" font-size="11" fill="#555">Color 1: Pantone 18-0627 TCX (Brand Olive #56502B).</text>
+      <text x="1000" y="40" font-family="'Montserrat'" font-size="11" fill="#555">Color 2: Warm Parchment Ivory (Pantone 11-0110 TPX #FBF8F1).</text>
+      <text x="1000" y="58" font-family="'Montserrat'" font-size="11" fill="#555">Foil: Kurz Luxor 388 Satin Gold Hot Foil Stamp on 'Kripti' wordmark and motifs.</text>
+
+      <text x="1500" y="0" font-family="'Montserrat'" font-size="12" font-weight="700" fill="#56502B">4. STORYBOOK INSERT</text>
+      <text x="1500" y="22" font-family="'Montserrat'" font-size="11" fill="#555">Accordion Insert: 7.5 × 2.4 inch (closed), 8 panels on 180 GSM cotton paper.</text>
+      <text x="1500" y="40" font-family="'Montserrat'" font-size="11" fill="#555">Tray Capacity: Precision cavity holds 12 rolled cones (25g each) in 2 rows of 6.</text>
+    </g>
+  </g>
+</svg>

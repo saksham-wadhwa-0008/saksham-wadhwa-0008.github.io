@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="1024" height="1024">
+  <!-- Levitating Diamond Apex Node -->
+  <polygon points="100,18 78,50 122,50" fill="#FF5722"/>
+  <!-- Ascendant Flank Pillars (Titanium White) -->
+  <path d="M 25 165 L 78 62 L 58 62 L 10 165 Z" fill="#F8FAFC"/>
+  <path d="M 175 165 L 122 62 L 142 62 L 190 165 Z" fill="#F8FAFC"/>
+  <!-- Central Quantum Nucleus -->
+  <circle cx="100" cy="115" r="4.5" fill="#FF5722"/>
+</svg>
