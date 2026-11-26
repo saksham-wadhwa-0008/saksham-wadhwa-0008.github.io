@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 120" width="128" height="120" role="img" aria-label="Kadam">
+  <title>Kadam - full colour, for dark backgrounds</title>
+  <path d="M56 18 L4 41 L56 64 Z" fill="#F4A48A" stroke="#F4A48A" stroke-width="4" stroke-linejoin="round"></path>
+  <path d="M64 48 L124 72 L64 96 Z" fill="#A99BC1" stroke="#A99BC1" stroke-width="4" stroke-linejoin="round"></path>
+  <rect x="52" y="8" width="16" height="112" rx="3" fill="#E0A52E"></rect>
+  <rect x="0" y="0" width="128" height="16" rx="3" fill="#F6F1EB"></rect>
+</svg>
