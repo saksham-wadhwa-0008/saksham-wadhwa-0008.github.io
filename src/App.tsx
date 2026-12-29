@@ -1,4 +1,4 @@
-import { useCallback, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
 import { KadamZone } from './components/KadamZone';
@@ -9,10 +9,42 @@ import { ResumeSection } from './components/ResumeSection';
 import { ContactFooter } from './components/ContactFooter';
 import { SITE_PROFILE, type PortfolioProject } from './data/portfolioData';
 
+export type CopyStatus = 'idle' | 'copied' | 'failed';
+
+function legacyCopyText(text: string): boolean {
+  if (typeof document === 'undefined' || typeof document.execCommand !== 'function') {
+    return false;
+  }
+  const textarea = document.createElement('textarea');
+  textarea.value = text;
+  textarea.setAttribute('readonly', '');
+  textarea.style.position = 'fixed';
+  textarea.style.left = '-9999px';
+  document.body.appendChild(textarea);
+  textarea.select();
+  let ok = false;
+  try {
+    ok = document.execCommand('copy');
+  } catch {
+    ok = false;
+  }
+  document.body.removeChild(textarea);
+  return ok;
+}
+
 export function App() {
   const [selectedProject, setSelectedProject] = useState<PortfolioProject | null>(null);
-  const [copiedEmail, setCopiedEmail] = useState(false);
+  const [copyStatus, setCopyStatus] = useState<CopyStatus>('idle');
   const lastTriggerRef = useRef<HTMLButtonElement | null>(null);
+  const copyTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (copyTimerRef.current !== null) {
+        window.clearTimeout(copyTimerRef.current);
+      }
+    };
+  }, []);
 
   const handleOpenProject = useCallback(
     (project: PortfolioProject, triggerEl: HTMLButtonElement | null) => {
@@ -28,16 +60,26 @@ export function App() {
   }, []);
 
   const handleCopyEmail = useCallback(async () => {
+    if (copyTimerRef.current !== null) {
+      window.clearTimeout(copyTimerRef.current);
+    }
+    let copied = false;
     try {
       if (navigator.clipboard?.writeText) {
         await navigator.clipboard.writeText(SITE_PROFILE.email);
+        copied = true;
+      } else {
+        copied = legacyCopyText(SITE_PROFILE.email);
       }
-      setCopiedEmail(true);
-      window.setTimeout(() => setCopiedEmail(false), 3200);
     } catch {
-      setCopiedEmail(true);
-      window.setTimeout(() => setCopiedEmail(false), 3200);
+      copied = legacyCopyText(SITE_PROFILE.email);
     }
+
+    setCopyStatus(copied ? 'copied' : 'failed');
+    copyTimerRef.current = window.setTimeout(() => {
+      setCopyStatus('idle');
+      copyTimerRef.current = null;
+    }, 3200);
   }, []);
 
   return (
@@ -52,14 +94,14 @@ export function App() {
       <Navbar />
 
       <main id="main-content">
-        <HeroSection copiedEmail={copiedEmail} onCopyEmail={handleCopyEmail} />
+        <HeroSection copyStatus={copyStatus} onCopyEmail={handleCopyEmail} />
         <KadamZone />
         <AkmeraZone />
         <ProjectArchive onSelectProject={handleOpenProject} />
         <ResumeSection />
       </main>
 
-      <ContactFooter copiedEmail={copiedEmail} onCopyEmail={handleCopyEmail} />
+      <ContactFooter copyStatus={copyStatus} onCopyEmail={handleCopyEmail} />
 
       <ProjectModal project={selectedProject} onClose={handleCloseProject} />
     </div>

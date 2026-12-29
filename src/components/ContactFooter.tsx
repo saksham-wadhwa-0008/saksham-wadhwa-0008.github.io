@@ -1,12 +1,13 @@
-import { ArrowUpRight, Check, Copy, Mail } from 'lucide-react';
+import { ArrowUpRight, Check, Copy, AlertCircle, Mail } from 'lucide-react';
+import type { CopyStatus } from '../App';
 import { SITE_PROFILE } from '../data/portfolioData';
 
 interface ContactFooterProps {
-  copiedEmail: boolean;
+  copyStatus: CopyStatus;
   onCopyEmail: () => void;
 }
 
-export function ContactFooter({ copiedEmail, onCopyEmail }: ContactFooterProps) {
+export function ContactFooter({ copyStatus, onCopyEmail }: ContactFooterProps) {
   return (
     <footer id="contact" className="bg-[var(--bg-stone)] py-14">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
@@ -30,12 +31,20 @@ export function ContactFooter({ copiedEmail, onCopyEmail }: ContactFooterProps) 
                 onClick={onCopyEmail}
                 className="inline-flex min-h-[44px] cursor-pointer items-center gap-2 rounded-xl bg-[var(--ink-editorial)] px-5 text-sm font-semibold text-[var(--bg-stone)] transition-opacity hover:opacity-90"
               >
-                {copiedEmail ? (
+                {copyStatus === 'copied' ? (
                   <Check className="h-4 w-4 text-emerald-400" aria-hidden="true" />
+                ) : copyStatus === 'failed' ? (
+                  <AlertCircle className="h-4 w-4 text-amber-300" aria-hidden="true" />
                 ) : (
                   <Copy className="h-4 w-4" aria-hidden="true" />
                 )}
-                <span>{copiedEmail ? 'Email Copied' : 'Copy Email'}</span>
+                <span>
+                  {copyStatus === 'copied'
+                    ? 'Email Copied'
+                    : copyStatus === 'failed'
+                      ? 'Copy Unavailable'
+                      : 'Copy Email'}
+                </span>
               </button>
 
               <a
@@ -50,9 +59,15 @@ export function ContactFooter({ copiedEmail, onCopyEmail }: ContactFooterProps) 
 
           <div
             aria-live="polite"
-            className="font-mono-code mt-4 min-h-[20px] text-xs font-semibold text-emerald-700"
+            className={`font-mono-code mt-4 min-h-[20px] text-xs font-semibold ${
+              copyStatus === 'failed' ? 'text-amber-700' : 'text-emerald-700'
+            }`}
           >
-            {copiedEmail ? `Copied ${SITE_PROFILE.email} to clipboard.` : ''}
+            {copyStatus === 'copied'
+              ? `Copied ${SITE_PROFILE.email} to clipboard.`
+              : copyStatus === 'failed'
+                ? `Clipboard access blocked. Email directly at ${SITE_PROFILE.email}.`
+                : ''}
           </div>
 
           <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-[var(--border-stone)] pt-6 text-xs text-[var(--muted-editorial)]">

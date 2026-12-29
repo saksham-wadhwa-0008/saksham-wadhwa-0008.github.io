@@ -77,23 +77,29 @@ export function ProjectArchive({ onSelectProject }: ProjectArchiveProps) {
             >
               <div>
                 {project.image && (
-                  <div className="mb-4 aspect-[16/10] overflow-hidden rounded-xl border border-[var(--border-stone)] bg-[#EFECE5]">
+                  <div
+                    className={`mb-4 aspect-[16/10] overflow-hidden rounded-xl border border-[var(--border-stone)] ${
+                      project.id === 'kadam' ? 'bg-[#F7F3EC] p-2' : 'bg-[#EFECE5]'
+                    }`}
+                  >
                     <img
                       src={project.image}
                       alt={`${project.title} preview`}
-                      width={1200}
-                      height={750}
+                      width={project.id === 'kadam' ? 760 : 1200}
+                      height={project.id === 'kadam' ? 1652 : 750}
                       loading="lazy"
-                      className="h-full w-full object-cover object-top"
+                      className={`h-full w-full ${
+                        project.id === 'kadam' ? 'object-contain' : 'object-cover object-top'
+                      }`}
                     />
                   </div>
                 )}
 
-                <div className="flex items-center justify-between gap-2">
+                <div className="flex flex-wrap items-center justify-between gap-2">
                   <span className="font-mono-code shrink-0 whitespace-nowrap rounded-md bg-[var(--bg-stone)] px-2.5 py-1 text-[11px] font-semibold text-[var(--accent-cobalt)]">
                     {project.visibility}
                   </span>
-                  <span className="font-mono-code tabular-nums text-right text-xs font-semibold text-[var(--muted-editorial)]">
+                  <span className="font-mono-code tabular-nums whitespace-nowrap text-xs font-semibold text-[var(--muted-editorial)]">
                     {project.metricBadge}
                   </span>
                 </div>

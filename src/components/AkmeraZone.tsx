@@ -139,6 +139,7 @@ export function AkmeraZone() {
                     <div className="mb-3 flex justify-end gap-2">
                       <button
                         type="button"
+                        aria-pressed={!showDieline}
                         onClick={() => setShowDieline(false)}
                         className={`min-h-[44px] cursor-pointer rounded-lg px-3.5 text-xs font-bold ${
                           !showDieline
@@ -150,6 +151,7 @@ export function AkmeraZone() {
                       </button>
                       <button
                         type="button"
+                        aria-pressed={showDieline}
                         onClick={() => setShowDieline(true)}
                         className={`inline-flex min-h-[44px] cursor-pointer items-center gap-1.5 rounded-lg px-3.5 text-xs font-bold ${
                           showDieline
@@ -163,10 +165,16 @@ export function AkmeraZone() {
                     </div>
                   )}
 
-                  <div className="grid grid-cols-1 gap-3 sm:grid-cols-12">
+                  <div className="grid grid-cols-1 items-center gap-3 sm:grid-cols-12">
                     <div
-                      className={`overflow-hidden rounded-xl border border-[var(--akmera-border)] bg-[var(--akmera-bg)] ${
-                        activeClient.mobileImage ? 'sm:col-span-8' : 'sm:col-span-12'
+                      className={`overflow-hidden rounded-xl border border-[var(--akmera-border)] ${
+                        showDieline ? 'bg-[#F4F1EA]' : 'bg-[var(--akmera-bg)]'
+                      } ${
+                        activeClient.mobileImage
+                          ? 'aspect-[1200/718] sm:col-span-8'
+                          : showDieline
+                            ? 'aspect-[3/2] sm:col-span-12'
+                            : 'aspect-[1200/896] sm:col-span-12'
                       }`}
                     >
                       <img
@@ -176,14 +184,14 @@ export function AkmeraZone() {
                             ? `${activeClient.name} print-ready packaging dieline specification`
                             : `${activeClient.name} showcase preview`
                         }
-                        width={1200}
-                        height={896}
+                        width={showDieline ? 2400 : 1200}
+                        height={showDieline ? 1600 : activeClient.mobileImage ? 718 : 896}
                         loading="lazy"
-                        className="h-full w-full object-cover"
+                        className={`h-full w-full ${showDieline ? 'object-contain' : 'object-cover object-top'}`}
                       />
                     </div>
                     {activeClient.mobileImage && (
-                      <div className="hidden overflow-hidden rounded-xl border border-[var(--akmera-border)] bg-[var(--akmera-bg)] sm:col-span-4 sm:block">
+                      <div className="mx-auto hidden aspect-[390/844] w-full max-w-[164px] overflow-hidden rounded-xl border border-[var(--akmera-border)] bg-[var(--akmera-bg)] sm:col-span-4 sm:block">
                         <img
                           src={activeClient.mobileImage}
                           alt={`${activeClient.name} mobile takeaway interface`}

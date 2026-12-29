@@ -58,8 +58,8 @@ export function KadamZone() {
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         {/* Header Bar */}
-        <div className="flex flex-col justify-between gap-6 border-b border-[var(--kadam-border)] pb-8 md:flex-row md:items-end">
-          <div className="max-w-2xl">
+        <div className="flex flex-col justify-between gap-6 border-b border-[var(--kadam-border)] pb-8 lg:flex-row lg:items-end">
+          <div className="max-w-xl">
             <div className="mb-3 flex items-center gap-3">
               <img
                 src="/media/kadam-mark-colour-light.svg"
@@ -82,7 +82,7 @@ export function KadamZone() {
             </p>
           </div>
 
-          <div className="flex flex-wrap items-center gap-3">
+          <div className="flex shrink-0 flex-wrap items-center gap-3">
             {/* Live Ivory / Dawn Persona Switcher */}
             <div
               role="group"

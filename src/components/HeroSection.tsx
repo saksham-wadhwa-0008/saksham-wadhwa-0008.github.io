@@ -1,12 +1,13 @@
-import { ArrowDownRight, ArrowUpRight, Copy, Check, MapPin, ShieldCheck } from 'lucide-react';
+import { ArrowDownRight, ArrowUpRight, Copy, Check, AlertCircle, MapPin, ShieldCheck } from 'lucide-react';
+import type { CopyStatus } from '../App';
 import { IMPACT_METRICS, SITE_PROFILE } from '../data/portfolioData';
 
 interface HeroSectionProps {
-  copiedEmail: boolean;
+  copyStatus: CopyStatus;
   onCopyEmail: () => void;
 }
 
-export function HeroSection({ copiedEmail, onCopyEmail }: HeroSectionProps) {
+export function HeroSection({ copyStatus, onCopyEmail }: HeroSectionProps) {
   return (
     <section
       id="overview"
@@ -15,15 +16,15 @@ export function HeroSection({ copiedEmail, onCopyEmail }: HeroSectionProps) {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-7">
-            <div className="mb-5 inline-flex flex-wrap items-center gap-2 rounded-full border border-[var(--border-stone)] bg-[var(--bg-paper)] px-3.5 py-1.5 text-xs font-medium text-[var(--muted-editorial)]">
-              <span className="inline-flex h-2 w-2 rounded-full bg-emerald-600" aria-hidden="true" />
-              <span className="font-mono-code font-semibold text-[var(--ink-editorial)]">
-                Gulaq by Estee
+            <div className="mb-5 inline-flex flex-wrap items-center gap-x-2.5 gap-y-1 rounded-2xl border border-[var(--border-stone)] bg-[var(--bg-paper)] px-3.5 py-1.5 text-xs font-medium text-[var(--muted-editorial)] sm:rounded-full">
+              <span className="inline-flex items-center gap-2">
+                <span className="inline-flex h-2 w-2 rounded-full bg-emerald-600" aria-hidden="true" />
+                <span className="font-mono-code font-semibold text-[var(--ink-editorial)]">
+                  Gulaq by Estee
+                </span>
               </span>
-              <span aria-hidden="true">·</span>
-              <span>Co-Founder @ Kadam</span>
-              <span aria-hidden="true">·</span>
-              <span>Founder @ AKMERA</span>
+              <span className="border-l border-[var(--border-stone)] pl-2.5">Co-Founder @ Kadam</span>
+              <span className="border-l border-[var(--border-stone)] pl-2.5">Founder @ AKMERA</span>
             </div>
 
             <h1 className="text-4xl font-extrabold tracking-tight text-[var(--ink-editorial)] sm:text-5xl lg:text-[3.4rem] lg:leading-[1.08]">
@@ -78,13 +79,19 @@ export function HeroSection({ copiedEmail, onCopyEmail }: HeroSectionProps) {
                 onClick={onCopyEmail}
                 className="inline-flex min-h-[44px] cursor-pointer items-center gap-2 rounded-xl border border-[var(--border-stone)] bg-[var(--bg-paper)] px-4 text-sm font-medium text-[var(--muted-editorial)] transition-colors hover:border-[var(--ink-editorial)] hover:text-[var(--ink-editorial)]"
               >
-                {copiedEmail ? (
+                {copyStatus === 'copied' ? (
                   <Check className="h-4 w-4 text-emerald-700" aria-hidden="true" />
+                ) : copyStatus === 'failed' ? (
+                  <AlertCircle className="h-4 w-4 text-amber-700" aria-hidden="true" />
                 ) : (
                   <Copy className="h-4 w-4" aria-hidden="true" />
                 )}
                 <span className="font-mono-code text-xs sm:text-sm">
-                  {copiedEmail ? 'Email copied' : SITE_PROFILE.email}
+                  {copyStatus === 'copied'
+                    ? 'Email copied'
+                    : copyStatus === 'failed'
+                      ? 'Copy blocked'
+                      : SITE_PROFILE.email}
                 </span>
               </button>
             </div>
