@@ -20,7 +20,7 @@ export function HeroSection({ copyStatus, onCopyEmail }: HeroSectionProps) {
               <span className="inline-flex items-center gap-2">
                 <span className="inline-flex h-2 w-2 rounded-full bg-emerald-600" aria-hidden="true" />
                 <span className="font-mono-code font-semibold text-[var(--ink-editorial)]">
-                  Gulaq by Estee
+                  Bain &amp; Company
                 </span>
               </span>
               <span className="border-l border-[var(--border-stone)] pl-2.5">Co-Founder @ Kadam</span>
@@ -36,8 +36,10 @@ export function HeroSection({ copyStatus, onCopyEmail }: HeroSectionProps) {
             </h1>
 
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-[var(--muted-editorial)] sm:text-lg">
-              I am <strong className="font-semibold text-[var(--ink-editorial)]">Saksham Wadhwa</strong>, a Senior
-              BI &amp; Data Engineer based in Gurgaon with 3.8+ years building 2TB+ BigQuery pipelines across{' '}
+              I am <strong className="font-semibold text-[var(--ink-editorial)]">Saksham Wadhwa</strong>, Specialist,
+              Corporate Relations &amp; Data Insights at{' '}
+              <strong className="font-semibold text-[var(--ink-editorial)]">Bain &amp; Company</strong> (Gurgaon), with
+              3.8+ years building 2TB+ BigQuery pipelines across{' '}
               <strong className="font-semibold text-[var(--ink-editorial)]">Gulaq by Estee</strong> and{' '}
               <strong className="font-semibold text-[var(--ink-editorial)]">Deloitte USI</strong>. Outside work, I
               co-founded{' '}

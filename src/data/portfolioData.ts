@@ -75,7 +75,7 @@ export interface EducationItem {
 
 export const SITE_PROFILE = {
   name: 'Saksham Wadhwa',
-  title: 'Data & BI Engineer | Co-Founder @ Kadam | Founder @ AKMERA Studio',
+  title: 'Specialist @ Bain & Company | Founder @ AKMERA Studio & Kadam.health',
   email: 'sakshamwadhwa3959@gmail.com',
   location: 'Gurgaon, India',
   linkedin: 'https://www.linkedin.com/in/saksham-wadhwa-/',
@@ -89,7 +89,7 @@ export const SITE_PROFILE = {
 } as const;
 
 export const IMPACT_METRICS: ImpactMetric[] = [
-  { value: '3.8+ Yrs', label: 'Data & BI Engineering', detail: 'Gulaq by Estee & Deloitte USI' },
+  { value: '3.8+ Yrs', label: 'Data & BI Engineering', detail: 'Bain & Company · Gulaq · Deloitte' },
   { value: '2TB+ / $2B+', label: 'BigQuery Warehouse', detail: 'Star Schema Claims & ELT' },
   { value: '99.9% / -30%', label: 'Parity & SLA Speed', detail: 'Automated Anomaly Controls' },
   { value: '1,081', label: 'Kadam Commits', detail: '521 TS/TSX · 59 Invariants' },
@@ -425,10 +425,21 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
 
 export const EXPERIENCE_TIMELINE: ExperienceItem[] = [
   {
+    id: 'bain',
+    role: 'Specialist, Corporate Relations - Data Insights',
+    organization: 'Bain & Company',
+    period: '12/2026 - Present',
+    location: 'Gurgaon',
+    highlights: [
+      'Driving data insights, executive reporting, and corporate relations analytics at Bain & Company.',
+      'Bridging governed cloud data pipelines with strategic stakeholder decision-making.',
+    ],
+  },
+  {
     id: 'gulaq',
     role: 'Senior Analyst (BI)',
     organization: 'Gulaq by Estee',
-    period: '04/2026 - Present',
+    period: '04/2026 - 12/2026',
     location: 'Gurgaon',
     highlights: [
       'Built the organization\'s first Business Intelligence ecosystem from 0-to-1 with unified event governance and analytics-ready master tables.',

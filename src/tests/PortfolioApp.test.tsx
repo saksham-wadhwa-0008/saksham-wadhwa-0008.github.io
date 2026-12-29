@@ -11,7 +11,8 @@ describe('Saksham Wadhwa Portfolio App', () => {
     );
     expect(screen.getByText('2TB+ / $2B+')).toBeInTheDocument();
     expect(screen.getByText('99.9% / -30%')).toBeInTheDocument();
-    expect(screen.getByText('04/2026 - Present · Gurgaon')).toBeInTheDocument();
+    expect(screen.getByText('12/2026 - Present · Gurgaon')).toBeInTheDocument();
+    expect(screen.getByText('04/2026 - 12/2026 · Gurgaon')).toBeInTheDocument();
     expect(screen.getByText('02/2023 - 04/2026 · Bengaluru')).toBeInTheDocument();
     expect(screen.getByText('2023 - 2025 · Bengaluru, India')).toBeInTheDocument();
     expect(screen.getByText('2019 - 2022 · Bengaluru, India')).toBeInTheDocument();
